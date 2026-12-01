@@ -12,7 +12,7 @@ namespace BenchFree
     {
         public const string GUID = "felih.BenchFree";
         public const string NAME = "Bench Free";
-        public const string VERSION = "1.0.0";
+        public const string VERSION = "1.0.1";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> Enabled;

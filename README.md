@@ -7,9 +7,9 @@ Mod para Valheim (BepInEx, client-side): construir, remover e consertar sem a ba
 For players, see [package/README.md](package/README.md). That file is also the Thunderstore page.
 Para jogadores, veja [package/README.md](package/README.md).
 
-Download: [Thunderstore](https://thunderstore.io/c/valheim/p/DJAventuras/BenchFree/) · [Nexus Mods](https://www.nexusmods.com/valheim/mods/4901) · [GitHub Releases](https://github.com/Felihens/BenchFree/releases)
+Download: [Thunderstore](https://thunderstore.io/c/valheim/p/DJAventuras/BenchFree/) · [Nexus Mods](https://www.nexusmods.com/valheim/mods/4901) · [GitHub Releases](https://github.com/AbsollKeeper/BenchFree/releases)
 
-Sister mods / mods irmãos: [Build Tweaks](https://github.com/Felihens/BuildTweaks), [DigForHoe](https://github.com/Felihens/DigForHoe), [Gather Tweaks](https://github.com/Felihens/GatherTweaks), [Resource Scanner](https://github.com/Felihens/ResourceScanner), [Ore Weak Spots](https://github.com/Felihens/OreWeakSpots), [Tree Weak Spots](https://github.com/Felihens/TreeWeakSpots).
+Sister mods / mods irmãos: [Build Tweaks](https://github.com/AbsollKeeper/BuildTweaks), [DigForHoe](https://github.com/AbsollKeeper/DigForHoe), [Gather Tweaks](https://github.com/AbsollKeeper/GatherTweaks), [Resource Scanner](https://github.com/AbsollKeeper/ResourceScanner), [Ore Weak Spots](https://github.com/AbsollKeeper/OreWeakSpots), [Tree Weak Spots](https://github.com/AbsollKeeper/TreeWeakSpots).
 
 ## How it works
 
